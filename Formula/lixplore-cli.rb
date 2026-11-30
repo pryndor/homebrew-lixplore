@@ -3,8 +3,8 @@ class LixploreCli < Formula
 
   desc "Academic Literature Search & Export CLI Tool"
   homepage "https://github.com/pryndor/Lixplore_cli"
-  url "https://github.com/pryndor/Lixplore_cli/archive/refs/tags/v1.2.3.tar.gz"
-  sha256 "6159d728caa1b9c91161d52157d3868742ebf602f009c7be3792e600c1bbe2f5"
+  url "https://github.com/pryndor/Lixplore_cli/archive/refs/tags/v1.2.4.tar.gz"
+  sha256 "70d3256a3199b1b8de9923713ca503c0aed3d47e859a005a686fee7b2685635b"
   license "MIT"
 
   depends_on "numpy"
